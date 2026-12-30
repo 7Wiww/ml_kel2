@@ -1,0 +1,154 @@
+{
+  "nama_model": "Random Forest (tuning)",
+  "nama_kelas": [
+    "BAIK",
+    "SANGAT TIDAK SEHAT",
+    "SEDANG",
+    "TIDAK SEHAT"
+  ],
+  "jumlah_latih": 10199,
+  "jumlah_uji": 4371,
+  "akurasi": 0.9583619309082589,
+  "presisi_macro": 0.9592748579631599,
+  "recall_macro": 0.9458958593168267,
+  "f1_macro": 0.9522387502278569,
+  "laporan": {
+    "BAIK": {
+      "precision": 0.9522431259044862,
+      "recall": 0.9151599443671766,
+      "f1-score": 0.9333333333333333,
+      "support": 719.0
+    },
+    "SANGAT TIDAK SEHAT": {
+      "precision": 0.9649122807017544,
+      "recall": 0.9821428571428571,
+      "f1-score": 0.9734513274336283,
+      "support": 56.0
+    },
+    "SEDANG": {
+      "precision": 0.9591289782244556,
+      "recall": 0.9808153477218226,
+      "f1-score": 0.9698509485094851,
+      "support": 2919.0
+    },
+    "TIDAK SEHAT": {
+      "precision": 0.9608150470219435,
+      "recall": 0.9054652880354506,
+      "f1-score": 0.932319391634981,
+      "support": 677.0
+    },
+    "accuracy": 0.9583619309082589,
+    "macro avg": {
+      "precision": 0.9592748579631599,
+      "recall": 0.9458958593168267,
+      "f1-score": 0.9522387502278569,
+      "support": 4371.0
+    },
+    "weighted avg": {
+      "precision": 0.9583315418704337,
+      "recall": 0.9583619309082589,
+      "f1-score": 0.9580771191578629,
+      "support": 4371.0
+    }
+  },
+  "matriks": [
+    [
+      658,
+      1,
+      58,
+      2
+    ],
+    [
+      0,
+      55,
+      0,
+      1
+    ],
+    [
+      33,
+      1,
+      2863,
+      22
+    ],
+    [
+      0,
+      0,
+      64,
+      613
+    ]
+  ],
+  "perbandingan": [
+    {
+      "Model": "Random Forest (tuning)",
+      "Skor CV": 0.9464,
+      "Sebaran CV": 0.0067,
+      "Skor latih": 1.0,
+      "Skor uji": 0.9522,
+      "Selisih": 0.0478,
+      "Diagnosis": "Wajar"
+    },
+    {
+      "Model": "Random Forest",
+      "Skor CV": 0.9379,
+      "Sebaran CV": 0.0092,
+      "Skor latih": 1.0,
+      "Skor uji": 0.9517,
+      "Selisih": 0.0483,
+      "Diagnosis": "Wajar"
+    },
+    {
+      "Model": "Decision Tree",
+      "Skor CV": 0.9104,
+      "Sebaran CV": 0.0062,
+      "Skor latih": 1.0,
+      "Skor uji": 0.917,
+      "Selisih": 0.083,
+      "Diagnosis": "Wajar"
+    },
+    {
+      "Model": "Decision Tree (tuning)",
+      "Skor CV": 0.9088,
+      "Sebaran CV": 0.0057,
+      "Skor latih": 1.0,
+      "Skor uji": 0.9202,
+      "Selisih": 0.0798,
+      "Diagnosis": "Wajar"
+    },
+    {
+      "Model": "SVM",
+      "Skor CV": 0.8748,
+      "Sebaran CV": 0.011,
+      "Skor latih": 0.9072,
+      "Skor uji": 0.9063,
+      "Selisih": 0.0009,
+      "Diagnosis": "Wajar"
+    },
+    {
+      "Model": "SVM (tuning)",
+      "Skor CV": 0.8703,
+      "Sebaran CV": 0.0082,
+      "Skor latih": 0.9139,
+      "Skor uji": 0.8873,
+      "Selisih": 0.0266,
+      "Diagnosis": "Wajar"
+    },
+    {
+      "Model": "Naive Bayes (tuning)",
+      "Skor CV": 0.6745,
+      "Sebaran CV": 0.0206,
+      "Skor latih": 0.6762,
+      "Skor uji": 0.6803,
+      "Selisih": -0.004,
+      "Diagnosis": "Underfitting"
+    },
+    {
+      "Model": "Naive Bayes",
+      "Skor CV": 0.582,
+      "Sebaran CV": 0.0417,
+      "Skor latih": 0.5793,
+      "Skor uji": 0.5854,
+      "Selisih": -0.0061,
+      "Diagnosis": "Underfitting"
+    }
+  ]
+}
